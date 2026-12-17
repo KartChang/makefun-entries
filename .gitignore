@@ -1,0 +1,11 @@
+.makefun/
+*.tar.gz
+*.db
+*.sqlite*
+.env
+*.key
+*.pem
+*.log
+api.sh
+claim-codes.txt
+*keypair*.json
